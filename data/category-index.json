@@ -1,0 +1,794 @@
+{
+  "beginner-cable-management": [
+    {
+      "id": 1,
+      "slug": "the-ultimate-guide-to-beginner-cable-management",
+      "title": "The Ultimate Guide to Beginner Cable Management",
+      "created_at": "2026-06-04T11:34:59.732108",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: The Ultimate Guide to Beginner Cable Management",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 2,
+      "slug": "beginner-cable-management-everything-you-need-to-know",
+      "title": "Beginner Cable Management: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.732228",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Beginner Cable Management: Everything You Need to Know",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 3,
+      "slug": "understanding-beginner-cable-management",
+      "title": "Understanding Beginner Cable Management",
+      "created_at": "2026-06-04T11:34:59.732293",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Understanding Beginner Cable Management",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 4,
+      "slug": "beginner-cable-management-tips-and-best-practices",
+      "title": "Beginner Cable Management Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.732357",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Beginner Cable Management Tips and Best Practices",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 5,
+      "slug": "the-history-of-beginner-cable-management",
+      "title": "The History of Beginner Cable Management",
+      "created_at": "2026-06-04T11:34:59.732421",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: The History of Beginner Cable Management",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 6,
+      "slug": "beginner-cable-management-in-2026-current-trends",
+      "title": "Beginner Cable Management in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.732478",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Beginner Cable Management in 2026: Current Trends",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 7,
+      "slug": "future-of-beginner-cable-management",
+      "title": "Future of Beginner Cable Management",
+      "created_at": "2026-06-04T11:34:59.732532",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Future of Beginner Cable Management",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 8,
+      "slug": "common-mistakes-in-beginner-cable-management",
+      "title": "Common Mistakes in Beginner Cable Management",
+      "created_at": "2026-06-04T11:34:59.732586",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Common Mistakes in Beginner Cable Management",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 9,
+      "slug": "beginner-cable-management-for-beginners",
+      "title": "Beginner Cable Management for Beginners",
+      "created_at": "2026-06-04T11:34:59.732643",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Beginner Cable Management for Beginners",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 10,
+      "slug": "advanced-beginner-cable-management-techniques",
+      "title": "Advanced Beginner Cable Management Techniques",
+      "created_at": "2026-06-04T11:34:59.732700",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Advanced Beginner Cable Management Techniques",
+        "width": 1015,
+        "height": 585
+      }
+    }
+  ],
+  "advanced-cable-management": [
+    {
+      "id": 19,
+      "slug": "the-ultimate-guide-to-advanced-cable-management",
+      "title": "The Ultimate Guide to Advanced Cable Management",
+      "created_at": "2026-06-04T11:34:59.733190",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: The Ultimate Guide to Advanced Cable Management",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 20,
+      "slug": "advanced-cable-management-everything-you-need-to-know",
+      "title": "Advanced Cable Management: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.733243",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Advanced Cable Management: Everything You Need to Know",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 21,
+      "slug": "understanding-advanced-cable-management",
+      "title": "Understanding Advanced Cable Management",
+      "created_at": "2026-06-04T11:34:59.733300",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Understanding Advanced Cable Management",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 22,
+      "slug": "advanced-cable-management-tips-and-best-practices",
+      "title": "Advanced Cable Management Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.733357",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Advanced Cable Management Tips and Best Practices",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 23,
+      "slug": "the-history-of-advanced-cable-management",
+      "title": "The History of Advanced Cable Management",
+      "created_at": "2026-06-04T11:34:59.733413",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: The History of Advanced Cable Management",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 24,
+      "slug": "advanced-cable-management-in-2026-current-trends",
+      "title": "Advanced Cable Management in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.733466",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Advanced Cable Management in 2026: Current Trends",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 25,
+      "slug": "future-of-advanced-cable-management",
+      "title": "Future of Advanced Cable Management",
+      "created_at": "2026-06-04T11:34:59.733522",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Future of Advanced Cable Management",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 26,
+      "slug": "common-mistakes-in-advanced-cable-management",
+      "title": "Common Mistakes in Advanced Cable Management",
+      "created_at": "2026-06-04T11:34:59.733574",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Common Mistakes in Advanced Cable Management",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 27,
+      "slug": "advanced-cable-management-for-beginners",
+      "title": "Advanced Cable Management for Beginners",
+      "created_at": "2026-06-04T11:34:59.733627",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Advanced Cable Management for Beginners",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 28,
+      "slug": "advanced-advanced-cable-management-techniques",
+      "title": "Advanced Advanced Cable Management Techniques",
+      "created_at": "2026-06-04T11:34:59.733681",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Advanced Advanced Cable Management Techniques",
+        "width": 942,
+        "height": 565
+      }
+    }
+  ],
+  "tips-cable-management": [
+    {
+      "id": 37,
+      "slug": "the-ultimate-guide-to-cable-management-tips",
+      "title": "The Ultimate Guide to Cable Management Tips",
+      "created_at": "2026-06-04T11:34:59.734305",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: The Ultimate Guide to Cable Management Tips",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 38,
+      "slug": "cable-management-tips-everything-you-need-to-know",
+      "title": "Cable Management Tips: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.734359",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Cable Management Tips: Everything You Need to Know",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 39,
+      "slug": "understanding-cable-management-tips",
+      "title": "Understanding Cable Management Tips",
+      "created_at": "2026-06-04T11:34:59.734414",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Understanding Cable Management Tips",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 40,
+      "slug": "cable-management-tips-tips-and-best-practices",
+      "title": "Cable Management Tips Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.734467",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Cable Management Tips Tips and Best Practices",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 41,
+      "slug": "the-history-of-cable-management-tips",
+      "title": "The History of Cable Management Tips",
+      "created_at": "2026-06-04T11:34:59.734523",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: The History of Cable Management Tips",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 42,
+      "slug": "cable-management-tips-in-2026-current-trends",
+      "title": "Cable Management Tips in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.734576",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Cable Management Tips in 2026: Current Trends",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 43,
+      "slug": "future-of-cable-management-tips",
+      "title": "Future of Cable Management Tips",
+      "created_at": "2026-06-04T11:34:59.734628",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Future of Cable Management Tips",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 44,
+      "slug": "common-mistakes-in-cable-management-tips",
+      "title": "Common Mistakes in Cable Management Tips",
+      "created_at": "2026-06-04T11:34:59.734693",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Common Mistakes in Cable Management Tips",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 45,
+      "slug": "cable-management-tips-for-beginners",
+      "title": "Cable Management Tips for Beginners",
+      "created_at": "2026-06-04T11:34:59.734751",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Cable Management Tips for Beginners",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 46,
+      "slug": "advanced-cable-management-tips-techniques",
+      "title": "Advanced Cable Management Tips Techniques",
+      "created_at": "2026-06-04T11:34:59.734798",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Advanced Cable Management Tips Techniques",
+        "width": 870,
+        "height": 482
+      }
+    }
+  ],
+  "history-cable-management": [
+    {
+      "id": 55,
+      "slug": "the-ultimate-guide-to-cable-management-history",
+      "title": "The Ultimate Guide to Cable Management History",
+      "created_at": "2026-06-04T11:34:59.735223",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: The Ultimate Guide to Cable Management History",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 56,
+      "slug": "cable-management-history-everything-you-need-to-know",
+      "title": "Cable Management History: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.735270",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Cable Management History: Everything You Need to Know",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 57,
+      "slug": "understanding-cable-management-history",
+      "title": "Understanding Cable Management History",
+      "created_at": "2026-06-04T11:34:59.735320",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Understanding Cable Management History",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 58,
+      "slug": "cable-management-history-tips-and-best-practices",
+      "title": "Cable Management History Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.735368",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Cable Management History Tips and Best Practices",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 59,
+      "slug": "the-history-of-cable-management-history",
+      "title": "The History of Cable Management History",
+      "created_at": "2026-06-04T11:34:59.735415",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: The History of Cable Management History",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 60,
+      "slug": "cable-management-history-in-2026-current-trends",
+      "title": "Cable Management History in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.735462",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Cable Management History in 2026: Current Trends",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 61,
+      "slug": "future-of-cable-management-history",
+      "title": "Future of Cable Management History",
+      "created_at": "2026-06-04T11:34:59.735512",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Future of Cable Management History",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 62,
+      "slug": "common-mistakes-in-cable-management-history",
+      "title": "Common Mistakes in Cable Management History",
+      "created_at": "2026-06-04T11:34:59.735561",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Common Mistakes in Cable Management History",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 63,
+      "slug": "cable-management-history-for-beginners",
+      "title": "Cable Management History for Beginners",
+      "created_at": "2026-06-04T11:34:59.735611",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Cable Management History for Beginners",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 64,
+      "slug": "advanced-cable-management-history-techniques",
+      "title": "Advanced Cable Management History Techniques",
+      "created_at": "2026-06-04T11:34:59.735658",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Advanced Cable Management History Techniques",
+        "width": 1015,
+        "height": 585
+      }
+    }
+  ],
+  "trending-cable-management": [
+    {
+      "id": 73,
+      "slug": "the-ultimate-guide-to-trending-cable-management",
+      "title": "The Ultimate Guide to Trending Cable Management",
+      "created_at": "2026-06-04T11:34:59.736199",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: The Ultimate Guide to Trending Cable Management",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 74,
+      "slug": "trending-cable-management-everything-you-need-to-know",
+      "title": "Trending Cable Management: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.736352",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Trending Cable Management: Everything You Need to Know",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 75,
+      "slug": "understanding-trending-cable-management",
+      "title": "Understanding Trending Cable Management",
+      "created_at": "2026-06-04T11:34:59.736437",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Understanding Trending Cable Management",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 76,
+      "slug": "trending-cable-management-tips-and-best-practices",
+      "title": "Trending Cable Management Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.736546",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Trending Cable Management Tips and Best Practices",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 77,
+      "slug": "the-history-of-trending-cable-management",
+      "title": "The History of Trending Cable Management",
+      "created_at": "2026-06-04T11:34:59.736624",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: The History of Trending Cable Management",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 78,
+      "slug": "trending-cable-management-in-2026-current-trends",
+      "title": "Trending Cable Management in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.736698",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Trending Cable Management in 2026: Current Trends",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 79,
+      "slug": "future-of-trending-cable-management",
+      "title": "Future of Trending Cable Management",
+      "created_at": "2026-06-04T11:34:59.736780",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Future of Trending Cable Management",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 80,
+      "slug": "common-mistakes-in-trending-cable-management",
+      "title": "Common Mistakes in Trending Cable Management",
+      "created_at": "2026-06-04T11:34:59.736839",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Common Mistakes in Trending Cable Management",
+        "width": 870,
+        "height": 482
+      }
+    },
+    {
+      "id": 81,
+      "slug": "trending-cable-management-for-beginners",
+      "title": "Trending Cable Management for Beginners",
+      "created_at": "2026-06-04T11:34:59.736913",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Trending Cable Management for Beginners",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 82,
+      "slug": "advanced-trending-cable-management-techniques",
+      "title": "Advanced Trending Cable Management Techniques",
+      "created_at": "2026-06-04T11:34:59.736966",
+      "image": {
+        "id": "5b1035dcd7a20d2242ef6c47d264b576f292670f8684de7efb077d726895bf6e",
+        "url": "https://picsum.photos/870/482?random=91",
+        "alt": "Featured image for: Advanced Trending Cable Management Techniques",
+        "width": 870,
+        "height": 482
+      }
+    }
+  ],
+  "tutorials-cable-management": [
+    {
+      "id": 91,
+      "slug": "the-ultimate-guide-to-cable-management-tutorials",
+      "title": "The Ultimate Guide to Cable Management Tutorials",
+      "created_at": "2026-06-04T11:34:59.737753",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: The Ultimate Guide to Cable Management Tutorials",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 92,
+      "slug": "cable-management-tutorials-everything-you-need-to-know",
+      "title": "Cable Management Tutorials: Everything You Need to Know",
+      "created_at": "2026-06-04T11:34:59.737803",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Cable Management Tutorials: Everything You Need to Know",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 93,
+      "slug": "understanding-cable-management-tutorials",
+      "title": "Understanding Cable Management Tutorials",
+      "created_at": "2026-06-04T11:34:59.737857",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Understanding Cable Management Tutorials",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 94,
+      "slug": "cable-management-tutorials-tips-and-best-practices",
+      "title": "Cable Management Tutorials Tips and Best Practices",
+      "created_at": "2026-06-04T11:34:59.737906",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Cable Management Tutorials Tips and Best Practices",
+        "width": 1015,
+        "height": 585
+      }
+    },
+    {
+      "id": 95,
+      "slug": "the-history-of-cable-management-tutorials",
+      "title": "The History of Cable Management Tutorials",
+      "created_at": "2026-06-04T11:34:59.737954",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: The History of Cable Management Tutorials",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 96,
+      "slug": "cable-management-tutorials-in-2026-current-trends",
+      "title": "Cable Management Tutorials in 2026: Current Trends",
+      "created_at": "2026-06-04T11:34:59.738002",
+      "image": {
+        "id": "9256a5f24811fb1cb143f3addff073dd9993e95ac50488f21342339e23fd010a",
+        "url": "https://picsum.photos/942/565?random=917",
+        "alt": "Featured image for: Cable Management Tutorials in 2026: Current Trends",
+        "width": 942,
+        "height": 565
+      }
+    },
+    {
+      "id": 97,
+      "slug": "future-of-cable-management-tutorials",
+      "title": "Future of Cable Management Tutorials",
+      "created_at": "2026-06-04T11:34:59.738056",
+      "image": {
+        "id": "037406d02f2ee25d57d0236217ef4a42b39f3dfab427334a1c9547fa91332e81",
+        "url": "https://picsum.photos/1063/501?random=192",
+        "alt": "Featured image for: Future of Cable Management Tutorials",
+        "width": 1063,
+        "height": 501
+      }
+    },
+    {
+      "id": 98,
+      "slug": "common-mistakes-in-cable-management-tutorials",
+      "title": "Common Mistakes in Cable Management Tutorials",
+      "created_at": "2026-06-04T11:34:59.738105",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Common Mistakes in Cable Management Tutorials",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 99,
+      "slug": "cable-management-tutorials-for-beginners",
+      "title": "Cable Management Tutorials for Beginners",
+      "created_at": "2026-06-04T11:34:59.738152",
+      "image": {
+        "id": "6f4c6f4546d4ef18ab376fc02c6f61522f68a87cbf2cf0f0bc0f1ed35695266b",
+        "url": "https://picsum.photos/1017/534?random=151",
+        "alt": "Featured image for: Cable Management Tutorials for Beginners",
+        "width": 1017,
+        "height": 534
+      }
+    },
+    {
+      "id": 100,
+      "slug": "advanced-cable-management-tutorials-techniques",
+      "title": "Advanced Cable Management Tutorials Techniques",
+      "created_at": "2026-06-04T11:34:59.738201",
+      "image": {
+        "id": "7192f68cf68fdd28b19a523fbe540e54eda0b2a4569473913bfea52ec9d3f91e",
+        "url": "https://picsum.photos/1015/585?random=230",
+        "alt": "Featured image for: Advanced Cable Management Tutorials Techniques",
+        "width": 1015,
+        "height": 585
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "siteId": "cable-management",
+  "generatedAt": "2026-06-04T11:34:59.788656",
+  "categories": [
+    "beginner-cable-management",
+    "advanced-cable-management",
+    "tips-cable-management",
+    "history-cable-management",
+    "trending-cable-management",
+    "tutorials-cable-management"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-cable-management",
+      "category_name": "Beginner Cable Management"
+    },
+    {
+      "category_slug": "advanced-cable-management",
+      "category_name": "Advanced Cable Management"
+    },
+    {
+      "category_slug": "tips-cable-management",
+      "category_name": "Cable Management Tips"
+    },
+    {
+      "category_slug": "history-cable-management",
+      "category_name": "Cable Management History"
+    },
+    {
+      "category_slug": "trending-cable-management",
+      "category_name": "Trending Cable Management"
+    },
+    {
+      "category_slug": "tutorials-cable-management",
+      "category_name": "Cable Management Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "cable-management",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "centered",
+    "site_title": "Cable Management Central",
+    "articles_per_row": 1
+  }
+}
